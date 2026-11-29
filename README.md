@@ -52,6 +52,7 @@
 | [1732-find-the-highest-altitude](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1732-find-the-highest-altitude) |
 | [0287-find-the-duplicate-number](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0287-find-the-duplicate-number) |
 | [1539-kth-missing-positive-number](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1539-kth-missing-positive-number) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 ## Binary Search
 |  |
 | ------- |
@@ -60,6 +61,7 @@
 | [0069-sqrtx](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0069-sqrtx) |
 | [0287-find-the-duplicate-number](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0287-find-the-duplicate-number) |
 | [1539-kth-missing-positive-number](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1539-kth-missing-positive-number) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 ## Dynamic Programming
 |  |
 | ------- |
