@@ -18,6 +18,7 @@
 | [0061-rotate-list](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0061-rotate-list) |
 | [0021-merge-two-sorted-lists](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0021-merge-two-sorted-lists) |
 | [0023-merge-k-sorted-lists](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0148-sort-list) |
 ## Two Pointers
 |  |
 | ------- |
@@ -27,6 +28,7 @@
 | [0287-find-the-duplicate-number](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0287-find-the-duplicate-number) |
 | [0345-reverse-vowels-of-a-string](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0061-rotate-list](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0061-rotate-list) |
+| [0148-sort-list](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0148-sort-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -130,6 +132,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0148-sort-list) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -138,8 +141,13 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0023-merge-k-sorted-lists) |
+## Sorting
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
