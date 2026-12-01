@@ -7,6 +7,7 @@
 | [0141-linked-list-cycle](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0142-linked-list-cycle-ii) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1684-count-the-number-of-consistent-strings) |
+| [0138-copy-list-with-random-pointer](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0138-copy-list-with-random-pointer) |
 ## Linked List
 |  |
 | ------- |
@@ -19,6 +20,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0021-merge-two-sorted-lists) |
 | [0023-merge-k-sorted-lists](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0148-sort-list) |
+| [0138-copy-list-with-random-pointer](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0138-copy-list-with-random-pointer) |
 ## Two Pointers
 |  |
 | ------- |
