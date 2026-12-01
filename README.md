@@ -21,6 +21,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0148-sort-list) |
 | [0138-copy-list-with-random-pointer](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0138-copy-list-with-random-pointer) |
+| [1472-design-browser-history](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1472-design-browser-history) |
 ## Two Pointers
 |  |
 | ------- |
@@ -57,6 +58,7 @@
 | [0287-find-the-duplicate-number](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0287-find-the-duplicate-number) |
 | [1539-kth-missing-positive-number](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1539-kth-missing-positive-number) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1472-design-browser-history](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1472-design-browser-history) |
 ## Binary Search
 |  |
 | ------- |
@@ -152,4 +154,20 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0148-sort-list) |
+## Stack
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1472-design-browser-history) |
+## Design
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1472-design-browser-history) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1472-design-browser-history) |
+## Data Stream
+|  |
+| ------- |
+| [1472-design-browser-history](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1472-design-browser-history) |
 <!---LeetCode Topics End-->
