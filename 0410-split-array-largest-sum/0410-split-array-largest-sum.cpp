@@ -1,34 +1,34 @@
 class Solution {
 public:
 
-    int func(vector<int>& nums,int n,int mid){
-        int student=1,pagestudent=0;
+    int findstudents(vector<int>& nums, int pages){
+        int students=1;
+        int pagestudents=0;
 
-        for(int i=0;i<n;i++){
-            if(nums[i]+pagestudent<=mid){
-                pagestudent+=nums[i];
-            }
+        for(int i=0;i<nums.size();i++){
+            if(nums[i]+pagestudents<=pages)
+               pagestudents+=nums[i];
             else{
-                student++;
-                pagestudent=nums[i];
+                students+=1;
+                pagestudents=nums[i];
             }
         }
-        return student;
+        return students;
     }
+
 
     int splitArray(vector<int>& nums, int k) {
         int n=nums.size();
+
         int low=*max_element(nums.begin(),nums.end());
         int high=accumulate(nums.begin(),nums.end(),0);
 
         if(k>n)
-          return -1;
+           return -1;
 
         while(low<=high){
             int mid=low+(high-low)/2;
-
-            int students=func(nums,n,mid);
-
+            int students=findstudents(nums,mid);
             if(students>k)
                low=mid+1;
             else
