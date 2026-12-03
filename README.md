@@ -91,6 +91,7 @@
 | [0069-sqrtx](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0069-sqrtx) |
 | [0509-fibonacci-number](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0509-fibonacci-number) |
 | [0070-climbing-stairs](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0070-climbing-stairs) |
+| [0050-powx-n](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0050-powx-n) |
 ## Newton's Method
 |  |
 | ------- |
@@ -101,6 +102,7 @@
 | [0025-reverse-nodes-in-k-group](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0025-reverse-nodes-in-k-group) |
 | [0509-fibonacci-number](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0509-fibonacci-number) |
 | [0021-merge-two-sorted-lists](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0021-merge-two-sorted-lists) |
+| [0050-powx-n](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0050-powx-n) |
 ## Simulation
 |  |
 | ------- |
