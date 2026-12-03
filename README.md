@@ -113,6 +113,7 @@
 | [1684-count-the-number-of-consistent-strings](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1704-determine-if-string-halves-are-alike) |
 | [0345-reverse-vowels-of-a-string](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0345-reverse-vowels-of-a-string) |
+| [0008-string-to-integer-atoi](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0008-string-to-integer-atoi) |
 ## Bit Manipulation
 |  |
 | ------- |
