@@ -108,6 +108,7 @@
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1920-build-array-from-permutation) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## String
 |  |
 | ------- |
@@ -118,6 +119,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0008-string-to-integer-atoi](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0008-string-to-integer-atoi) |
 | [0022-generate-parentheses](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0022-generate-parentheses) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -163,6 +165,7 @@
 |  |
 | ------- |
 | [1472-design-browser-history](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1472-design-browser-history) |
+| [1910-remove-all-occurrences-of-a-substring](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1910-remove-all-occurrences-of-a-substring) |
 ## Design
 |  |
 | ------- |
