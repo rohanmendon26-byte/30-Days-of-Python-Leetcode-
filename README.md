@@ -59,6 +59,7 @@
 | [1539-kth-missing-positive-number](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1539-kth-missing-positive-number) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1472-design-browser-history](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1472-design-browser-history) |
+| [0014-longest-common-prefix](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0014-longest-common-prefix) |
 ## Binary Search
 |  |
 | ------- |
@@ -123,6 +124,7 @@
 | [0022-generate-parentheses](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0022-generate-parentheses) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1903-largest-odd-number-in-string](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1903-largest-odd-number-in-string) |
+| [0014-longest-common-prefix](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0014-longest-common-prefix) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -189,4 +191,8 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0022-generate-parentheses) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
