@@ -79,6 +79,7 @@
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0410-split-array-largest-sum) |
+| [1903-largest-odd-number-in-string](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1903-largest-odd-number-in-string) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -93,6 +94,7 @@
 | [0509-fibonacci-number](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0509-fibonacci-number) |
 | [0070-climbing-stairs](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0070-climbing-stairs) |
 | [0050-powx-n](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0050-powx-n) |
+| [1903-largest-odd-number-in-string](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1903-largest-odd-number-in-string) |
 ## Newton's Method
 |  |
 | ------- |
@@ -120,6 +122,7 @@
 | [0008-string-to-integer-atoi](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0008-string-to-integer-atoi) |
 | [0022-generate-parentheses](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0022-generate-parentheses) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [1903-largest-odd-number-in-string](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1903-largest-odd-number-in-string) |
 ## Bit Manipulation
 |  |
 | ------- |
