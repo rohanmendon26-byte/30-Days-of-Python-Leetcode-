@@ -97,6 +97,7 @@
 | [0070-climbing-stairs](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0070-climbing-stairs) |
 | [0050-powx-n](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0050-powx-n) |
 | [1903-largest-odd-number-in-string](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1903-largest-odd-number-in-string) |
+| [1922-count-good-numbers](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1922-count-good-numbers) |
 ## Newton's Method
 |  |
 | ------- |
@@ -108,6 +109,7 @@
 | [0509-fibonacci-number](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0509-fibonacci-number) |
 | [0021-merge-two-sorted-lists](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0050-powx-n) |
+| [1922-count-good-numbers](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1922-count-good-numbers) |
 ## Simulation
 |  |
 | ------- |
