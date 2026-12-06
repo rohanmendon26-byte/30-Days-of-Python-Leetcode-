@@ -60,6 +60,7 @@
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1472-design-browser-history](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1472-design-browser-history) |
 | [0014-longest-common-prefix](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0014-longest-common-prefix) |
+| [0078-subsets](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0078-subsets) |
 ## Binary Search
 |  |
 | ------- |
@@ -130,6 +131,7 @@
 | ------- |
 | [1684-count-the-number-of-consistent-strings](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1684-count-the-number-of-consistent-strings) |
 | [0287-find-the-duplicate-number](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0287-find-the-duplicate-number) |
+| [0078-subsets](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0078-subsets) |
 ## Counting
 |  |
 | ------- |
@@ -187,6 +189,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0078-subsets) |
 ## Bracket Sequences
 |  |
 | ------- |
