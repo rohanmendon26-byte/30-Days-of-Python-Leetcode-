@@ -128,6 +128,7 @@
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1903-largest-odd-number-in-string](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1903-largest-odd-number-in-string) |
 | [0014-longest-common-prefix](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0020-valid-parentheses) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -175,6 +176,7 @@
 | ------- |
 | [1472-design-browser-history](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1472-design-browser-history) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [0020-valid-parentheses](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0020-valid-parentheses) |
 ## Design
 |  |
 | ------- |
@@ -196,6 +198,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0022-generate-parentheses) |
+| [0020-valid-parentheses](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0020-valid-parentheses) |
 ## Trie
 |  |
 | ------- |
