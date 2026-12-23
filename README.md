@@ -130,6 +130,7 @@
 | [0014-longest-common-prefix](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1021-remove-outermost-parentheses) |
+| [0796-rotate-string](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0796-rotate-string) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -206,4 +207,8 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0014-longest-common-prefix) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
