@@ -8,6 +8,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0142-linked-list-cycle-ii) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1684-count-the-number-of-consistent-strings) |
 | [0138-copy-list-with-random-pointer](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0138-copy-list-with-random-pointer) |
+| [0242-valid-anagram](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0242-valid-anagram) |
 ## Linked List
 |  |
 | ------- |
@@ -131,6 +132,7 @@
 | [0020-valid-parentheses](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1021-remove-outermost-parentheses) |
 | [0796-rotate-string](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0796-rotate-string) |
+| [0242-valid-anagram](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0242-valid-anagram) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -173,6 +175,7 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0148-sort-list) |
+| [0242-valid-anagram](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0242-valid-anagram) |
 ## Stack
 |  |
 | ------- |
