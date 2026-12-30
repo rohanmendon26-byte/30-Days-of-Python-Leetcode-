@@ -9,6 +9,7 @@
 | [1684-count-the-number-of-consistent-strings](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1684-count-the-number-of-consistent-strings) |
 | [0138-copy-list-with-random-pointer](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0138-copy-list-with-random-pointer) |
 | [0242-valid-anagram](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0242-valid-anagram) |
+| [0013-roman-to-integer](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0013-roman-to-integer) |
 ## Linked List
 |  |
 | ------- |
@@ -99,6 +100,7 @@
 | [0050-powx-n](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0050-powx-n) |
 | [1903-largest-odd-number-in-string](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1903-largest-odd-number-in-string) |
 | [1922-count-good-numbers](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1922-count-good-numbers) |
+| [0013-roman-to-integer](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0013-roman-to-integer) |
 ## Newton's Method
 |  |
 | ------- |
@@ -133,6 +135,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1021-remove-outermost-parentheses) |
 | [0796-rotate-string](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0796-rotate-string) |
 | [0242-valid-anagram](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0242-valid-anagram) |
+| [0013-roman-to-integer](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0013-roman-to-integer) |
 ## Bit Manipulation
 |  |
 | ------- |
