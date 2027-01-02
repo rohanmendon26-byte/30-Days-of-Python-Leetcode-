@@ -136,12 +136,14 @@
 | [0796-rotate-string](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0796-rotate-string) |
 | [0242-valid-anagram](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0242-valid-anagram) |
 | [0013-roman-to-integer](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0013-roman-to-integer) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [1684-count-the-number-of-consistent-strings](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/1684-count-the-number-of-consistent-strings) |
 | [0287-find-the-duplicate-number](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0287-find-the-duplicate-number) |
 | [0078-subsets](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0078-subsets) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Counting
 |  |
 | ------- |
@@ -203,6 +205,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/0078-subsets) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/rohanmendon26-byte/30-Days-of-Python-Leetcode-/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Bracket Sequences
 |  |
 | ------- |
